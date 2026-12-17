@@ -20,6 +20,8 @@ c = a / b;
 Console.WriteLine(c);
 }
 
+//OrderPrecedence();
+
 void OrderPrecedence()
 {
 int a = 5;
