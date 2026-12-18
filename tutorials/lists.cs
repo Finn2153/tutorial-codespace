@@ -50,4 +50,4 @@ fibonacciNumbers.Add(previous + previous2);
 foreach (var item in fibonacciNumbers)
 {
     Console.WriteLine(item);
-}
+} console.WriteLine(); 
